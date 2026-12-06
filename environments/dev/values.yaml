@@ -6,7 +6,7 @@ global:
     # The commit dev runs, set together with chart.targetRevision in env.yaml by the fdp images
     # workflow after every merge to main (scripts/promote.sh dev <commit>). Images are tagged with
     # the full commit ID, so every deploy is a commit here and Argo CD rolls the pods.
-    tag: "c1ab6cbb5d3aa4e04008f1a7f64f89b014b09779"
+    tag: "c628374528064c2d794e4e5ea50ed80f724283a7"
     pullPolicy: Always
   otel:
     # OpenTelemetry collector of the cluster's observability stack (not managed by this repo).
