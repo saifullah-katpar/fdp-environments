@@ -1,0 +1,16 @@
+# Sandbox stub for FDP-411 rehearsal: the real validate job needs the org runner and the apps/,
+# platform/ and templates/ trees. promote-dev.yml only waits for a check-run named "validate".
+name: validate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"
